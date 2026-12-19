@@ -12,7 +12,7 @@ TapTap 聚光灯 GameJam 2026 项目。
 ## Branch
 
 - `main`：稳定、可交付版本
-- `dev`：日常开发主线
+- `dev`：日常开发主线（目前完整版本在这里）
 - `feature/*`：个人功能开发分支
 
 ## Documentation
