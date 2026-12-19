@@ -1,7 +1,5 @@
 # 《埃格道的虚席》
 
-[游戏主页入口](https://tap.cn/l5h0BASes)
-
 《埃格道的虚席》是一款以奥塞梯民俗为底色的叙事解谜游戏。重返故乡的少年纳菲，卷入一场争斗与宴席并行的调查。在奥塞梯民俗的独特氛围中探寻线索，让故事与真相逐步涌现。
 
 ## 项目简介
@@ -65,28 +63,3 @@ Unity 工程位于仓库的 `New Unity Project/` 目录中，包含 `Assets/`、
 ## 项目文档与资源管理
 
 项目设计文档、世界观、剧情、开发日志和测试记录统一维护于飞书知识库。大型二进制资源使用 Git LFS 管理。
-
-【策划文档】
-https://gcnhk6l751ri.feishu.cn/wiki/T9CEwBce1iIqPNkAGLJc98oAnMe?from=from_copylink
-
-【美术需求文档】
-https://www.kdocs.cn/l/cniVyYXhd4xW
-
-【10月3日会议-确定选题】
-会议主题：确定“情绪涌现（主题与玩法）×色彩涌现（视觉表现）×奥赛梯族民俗（叙事背景）”的大方向与核心主题，安排后续工作。
-会议纪要：https://icnwyc1vx8v1.feishu.cn/docx/XV48dgoRSomE9MxUvqZcHNAEnVf?from=from_copylink
-
-【10月5日会议-故事定稿及初步设计】
-会议纪要：https://icnwyc1vx8v1.feishu.cn/wiki/TuUGwyf8mieLCmkSvHZc8lsRnkh?from=from_copylink
-
-【10月7日会议-需求对齐（美术）】
-会议纪要：https://my.feishu.cn/docx/NM4UdryGvoyvg4xWOhzclGp3nEf?from=from_copylink
-
-【10月10日会议-项目需求对齐与关卡设计确认】
-会议纪要：https://icnwyc1vx8v1.feishu.cn/docx/H1sddR03Aop31Zxwh1CcU7BhnIc?from=from_copylink
-
-【10月11日会议-技术需求对接（1）】
-https://my.feishu.cn/docx/VPLPdsy1KoxsO4xNhQVcVDzLn3g?from=from_copylink
-
-【10月11日会议-技术需求对接（2）】
-https://my.feishu.cn/docx/BFvTdOil7oSy6Dx1439cm7LYntb?from=from_copylink
